@@ -1,64 +1,67 @@
-# \# Smart Driver Drowsiness Alert System for Electric Vehicles
+## 🚗 Smart Driver Drowsiness Alert System
 
-# 
+---
 
-# \## 🚗 Project Description
+## 📌 Project Overview
+This system detects driver drowsiness and gives real-time alerts using buzzer and LED to prevent accidents.
 
-# Arduino based driver drowsiness detection and anti-sleep alert system for electric vehicles using MPU6050 sensor.
+---
 
-# 
+## 🔧 Hardware Setup
 
-# \## 🎯 Objective
+<p align="center">
+  <img src="assets/hardware.png" width="700">
+</p>
 
-# To detect driver fatigue or drowsiness and alert the driver in real-time to prevent road accidents.
+---
 
-# 
+## ⚡ Circuit Diagram
 
-# \## ⚙️ Working Principle
+<p align="center">
+  <img src="assets/circuit.png" width="700">
+</p>
 
-# The system uses an MPU6050 sensor to monitor head movement and detect signs of drowsiness. If abnormal movement or inactivity is detected, an alert is triggered.
+---
 
-# 
+## 🧩 Block Diagram
 
-# \## 🛠️ Components Used
+<p align="center">
+  <img src="assets/blockdiagram.png" width="700">
+</p>
 
-# \- Arduino UNO
+---
 
-# \- MPU6050 Sensor
+## 🔌 Detailed Circuit
 
-# \- Buzzer
+<p align="center">
+  <img src="assets/circuitdiagram.png" width="700">
+</p>
 
-# \- Connecting Wires
+---
 
-# \- Power Supply
+## 🚨 Working
+- Sensors detect eye closure  
+- Arduino processes signals  
+- Buzzer alerts driver  
+- LED indication for warning  
 
-# 
+---
 
-# \## 📁 Project Files
+## 📂 Files
+- Code: `DrowsinessAlert.ino`  
+- Report: `Smart Driver Report.pdf`  
+- Images: `/assets`
 
-# \- DrowsinessAlert.ino → Arduino source code
+---
 
-# \- Smart Driver Report.pdf → Project report
+## ⭐ Tech Stack
+- Arduino UNO  
+- IR Sensor  
+- Buzzer  
+- LED  
+- Embedded C  
 
-# 
+---
 
-# \## 🚀 Features
-
-# \- Real-time drowsiness detection
-
-# \- Immediate alert system
-
-# \- Suitable for electric vehicles
-
-# \- Low cost and efficient design
-
-# 
-
-# \## 👨‍💻 Team Members
-
-# \- Barath T E
-
-# \- Aswin N
-
-# \- Kavin A E
-
+## 👨‍💻 Project
+Smart Driver Safety System
